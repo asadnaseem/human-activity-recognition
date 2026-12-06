@@ -15,7 +15,7 @@ Everything is in one file: `human_activity_recognition.py`.
 - 6 activity labels
 - official split by volunteer: 7,352 training windows (21 volunteers) and 2,947 test windows (9 volunteers)
 
-The dataset (about 270 MB unzipped) is not stored in this repository. The script downloads it from UCI into `data/` the first time it runs.
+The dataset (about 270 MB unzipped) is not stored in this repository. The script downloads the 58 MB zip from UCI into `data/` and unzips it the first time it runs, so the first run needs an internet connection.
 
 ## How to run
 
