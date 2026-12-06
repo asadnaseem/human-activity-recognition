@@ -1,0 +1,62 @@
+KNN
+---
+                    precision    recall  f1-score   support
+
+           Walking     0.8228    0.9738    0.8920       496
+  Walking upstairs     0.8763    0.9023    0.8891       471
+Walking downstairs     0.9621    0.7262    0.8277       420
+           Sitting     0.8818    0.7597    0.8162       491
+          Standing     0.7990    0.9342    0.8614       532
+            Laying     0.9961    0.9516    0.9733       537
+
+          accuracy                         0.8802      2947
+         macro avg     0.8897    0.8746    0.8766      2947
+      weighted avg     0.8883    0.8802    0.8790      2947
+
+
+Logistic Regression
+-------------------
+                    precision    recall  f1-score   support
+
+           Walking     0.9444    0.9940    0.9686       496
+  Walking upstairs     0.9592    0.9490    0.9541       471
+Walking downstairs     0.9900    0.9405    0.9646       420
+           Sitting     0.9706    0.8737    0.9196       491
+          Standing     0.8857    0.9756    0.9284       532
+            Laying     0.9981    0.9888    0.9935       537
+
+          accuracy                         0.9549      2947
+         macro avg     0.9580    0.9536    0.9548      2947
+      weighted avg     0.9568    0.9549    0.9548      2947
+
+
+Decision Tree
+-------------
+                    precision    recall  f1-score   support
+
+           Walking     0.8321    0.9093    0.8690       496
+  Walking upstairs     0.8337    0.7665    0.7987       471
+Walking downstairs     0.8519    0.8357    0.8438       420
+           Sitting     0.8571    0.7576    0.8043       491
+          Standing     0.7980    0.8835    0.8385       532
+            Laying     1.0000    1.0000    1.0000       537
+
+          accuracy                         0.8626      2947
+         macro avg     0.8621    0.8588    0.8590      2947
+      weighted avg     0.8638    0.8626    0.8618      2947
+
+
+ANN
+---
+                    precision    recall  f1-score   support
+
+           Walking     0.9205    0.9798    0.9492       496
+  Walking upstairs     0.9353    0.9214    0.9283       471
+Walking downstairs     0.9749    0.9238    0.9487       420
+           Sitting     0.8774    0.9185    0.8975       491
+          Standing     0.8787    0.8853    0.8820       532
+            Laying     1.0000    0.9441    0.9713       537
+
+          accuracy                         0.9287      2947
+         macro avg     0.9311    0.9288    0.9295      2947
+      weighted avg     0.9304    0.9287    0.9291      2947
